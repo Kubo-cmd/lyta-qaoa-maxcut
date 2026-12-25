@@ -26,10 +26,9 @@ requiring external accounts or infrastructure.
 ## Status
 
 - Scaffold, deterministic tests, small playground, and CI are in place.
-- Verified on Python 3.11/3.12 with clean installs: 12 tests pass, the
-  p=2/n=4 self-check matches the recorded reference, the wheel installs and
-  runs the CLI, and the p-only path emits only p=2.
+- CI is green on Python 3.11/3.12: install, compile, self-check, pytest,
+  playground smoke, and `pip check`.
+- Published as a public GitHub repo: `Kubo-cmd/lyta-qaoa-maxcut` (branch `main`),
+  committed and pushed.
 - Result JSON is sanitized: 9 JSON files, no private paths, credentials, or
   operational LYTA data found by the scans.
-- Publish: not pushed. Waiting for explicit go-ahead before any git init,
-  commit, or remote publication.
