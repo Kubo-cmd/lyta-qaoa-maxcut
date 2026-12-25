@@ -117,10 +117,7 @@ def test_final_results_contract():
     assert len(data["results"]) == 20
     assert sum(1 for r in data["results"] if r["n"] == 10) == 5
     assert all(r["sa_found_exact"] for r in data["results"])
-    assert all(
-        [q["p"] for q in r["qaoa"]] == [1, 2, 3, 4]
-        for r in data["results"]
-    )
+    assert all([q["p"] for q in r["qaoa"]] == [1, 2, 3, 4] for r in data["results"])
     assert not any(q["beats_sa"] for r in data["results"] for q in r["qaoa"])
     for key, agg in data["summary"].items():
         n, p = key.split("/")

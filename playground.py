@@ -34,9 +34,7 @@ def playground_row(n: int, maxiter: int) -> dict:
         "qaoa": [],
     }
     for p, starts in ((1, QAOA_STARTS[1]), (2, QAOA_STARTS[2])):
-        q = optimize_qaoa_depth(
-            n, edges, p, SEED + 2000 + n * 10 + p, starts, maxiter
-        )
+        q = optimize_qaoa_depth(n, edges, p, SEED + 2000 + n * 10 + p, starts, maxiter)
         q["approx_ratio"] = q["expected_cut"] / exact
         q["beats_sa_cut"] = q["expected_cut"] > sa["best_cut"] + 1e-9
         row["qaoa"].append(q)
@@ -52,8 +50,7 @@ def format_row(row: dict) -> str:
         )
     return (
         f"n={row['n']:<2} exact={row['exact_cut']:<2} "
-        f"SA={row['sa_cut']:<2} ({sa_state})  "
-        + "  ".join(parts)
+        f"SA={row['sa_cut']:<2} ({sa_state})  " + "  ".join(parts)
     )
 
 
@@ -80,7 +77,9 @@ def main(argv: list[str] | None = None) -> int:
             parser.error("n must be even and >= 4")
         ns.append(n)
 
-    print("✨ small playground — small synthetic MaxCut, no hardware, no accounts (◕‿◕)")
+    print(
+        "✨ small playground — small synthetic MaxCut, no hardware, no accounts (◕‿◕)"
+    )
     print("QAOA is noiseless statevector; SA is the tuned local baseline.\n")
     rows = [playground_row(n, args.maxiter) for n in ns]
     for row in rows:
@@ -89,9 +88,11 @@ def main(argv: list[str] | None = None) -> int:
     print(
         "\nHonest note: small synthetic graphs, not a quantum-advantage or "
         "hardware claim. "
-        + ("SA hit the exact optimum on every graph here. "
-           if all_sa_exact else
-           "SA did not hit the exact optimum on every graph here. ")
+        + (
+            "SA hit the exact optimum on every graph here. "
+            if all_sa_exact
+            else "SA did not hit the exact optimum on every graph here. "
+        )
         + "QAOA p=1/p=2 are expectations, not shots or hardware results."
     )
     return 0

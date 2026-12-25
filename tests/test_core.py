@@ -5,10 +5,9 @@ from __future__ import annotations
 import pytest
 
 from lyta_qaoa_maxcut.core import (
-    QAOA_MAXITER,
     P2_K4_REFERENCE,
-    SEED,
     SA_SCHEDULES,
+    SEED,
     exact_maxcut,
     optimize_qaoa_depth,
     pauli_expected_cut,

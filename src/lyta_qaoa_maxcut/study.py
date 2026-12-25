@@ -33,7 +33,6 @@ from .core import (
     exact_maxcut,
     optimize_qaoa_depth,
     pauli_expected_cut,
-    sv_expected_cut,
     three_regular,
     tuned_sa,
     warm_from,
@@ -77,7 +76,9 @@ def parse_args(argv=None):
         help="run only one depth (e.g. 1) for a narrow shard",
     )
     ap.add_argument(
-        "--date", default=datetime.date.today().isoformat(), help="study date (YYYY-MM-DD)"
+        "--date",
+        default=datetime.date.today().isoformat(),
+        help="study date (YYYY-MM-DD)",
     )
     return ap.parse_args(argv)
 
@@ -217,18 +218,13 @@ def compare_to_prev(prev, summary):
         n_s, p_s = key.split("/")
         n, p = int(n_s[2:]), int(p_s[2:])
         pqs = [
-            q
-            for r in prev["results"]
-            for q in r["qaoa"]
-            if r["n"] == n and q["p"] == p
+            q for r in prev["results"] for q in r["qaoa"] if r["n"] == n and q["p"] == p
         ]
         if pqs:
             agg["prev_mean_ratio"] = round(
                 float(np.mean([q["approx_ratio"] for q in pqs])), 6
             )
-            agg["delta_vs_prev"] = round(
-                agg["mean_ratio"] - agg["prev_mean_ratio"], 6
-            )
+            agg["delta_vs_prev"] = round(agg["mean_ratio"] - agg["prev_mean_ratio"], 6)
     return summary
 
 
@@ -359,7 +355,9 @@ def timing_probe():
                 "seconds": round(dt, 4),
             }
             rows.append(rec)
-            print(f"timing n={n} {method} bond={bond} {dt:.3f}s <C>={cut:.4f}", flush=True)
+            print(
+                f"timing n={n} {method} bond={bond} {dt:.3f}s <C>={cut:.4f}", flush=True
+            )
             if dt > EVAL_ABORT_S:
                 aborted = True
                 break
@@ -391,8 +389,7 @@ def crossover_main(argv=None):
     with open(path, "w") as f:
         json.dump(out, f, indent=2)
     print(
-        f"wrote {path} advantage_claim={any_win} "
-        f"sa_all_exact={sa_all_exact}",
+        f"wrote {path} advantage_claim={any_win} sa_all_exact={sa_all_exact}",
         flush=True,
     )
     return 0

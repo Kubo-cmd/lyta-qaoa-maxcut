@@ -31,7 +31,9 @@ def load_shards(paths: list[str]) -> list[dict]:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("shards", nargs="+", help="shard JSONs, last one wins duplicates")
+    parser.add_argument(
+        "shards", nargs="+", help="shard JSONs, last one wins duplicates"
+    )
     parser.add_argument("--out", required=True, help="merged JSON path")
     parser.add_argument(
         "--prev-file",
@@ -60,7 +62,10 @@ def main() -> int:
         for row in rows:
             key = (row["n"], row.get("repeat", 0))
             if key in seen:
-                print(f"WARN duplicate (n={key[0]}, repeat={key[1]}) superseded", flush=True)
+                print(
+                    f"WARN duplicate (n={key[0]}, repeat={key[1]}) superseded",
+                    flush=True,
+                )
                 continue
             seen.add(key)
             results.append(row)
@@ -120,11 +125,10 @@ def main() -> int:
         json.dump(out, f, indent=2)
 
     print(f"merged {len(results)} rows from {len(shards)} shard(s) -> {out_path}")
+    print(f"complete={complete} n_list={n_list} repeats_by_n={repeats_by_n}")
     print(
-        f"complete={complete} n_list={n_list} "
-        f"repeats_by_n={repeats_by_n}"
+        f"{'n/p':>10} {'cnt':>3} {'mean':>8} {'min':>8} {'max':>8} {'prev':>8} {'delta':>8}"
     )
-    print(f"{'n/p':>10} {'cnt':>3} {'mean':>8} {'min':>8} {'max':>8} {'prev':>8} {'delta':>8}")
     for key, agg in summary.items():
         print(
             f"{key:>10} {agg['count']:>3} {agg['mean_ratio']:>8.4f} "
@@ -134,7 +138,9 @@ def main() -> int:
             flush=True,
         )
     if not complete:
-        print("INCOMPLETE: missing n/repeat/depths or budget-exhausted rows", flush=True)
+        print(
+            "INCOMPLETE: missing n/repeat/depths or budget-exhausted rows", flush=True
+        )
         return 1
     return 0
 

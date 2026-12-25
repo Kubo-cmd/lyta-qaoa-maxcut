@@ -96,8 +96,7 @@ def sa_once(n, edges, adj, steps, rng, t0=1.5, t1=0.01):
         if delta >= 0 or rng.random() < np.exp(delta / temp):
             x[i] = 1 - xi
             cur += delta
-            if cur > best:
-                best = cur
+            best = max(best, cur)
     return int(best)
 
 
@@ -188,7 +187,9 @@ def optimize_qaoa(n, edges, p, seed):
             evals += 1
             return -sv_expected_cut(n, edges, x[:p], x[p:], _sim)
 
-        res = minimize(neg, x0, method="COBYLA", options={"maxiter": QAOA_MAXITER, "rhobeg": 0.4})
+        res = minimize(
+            neg, x0, method="COBYLA", options={"maxiter": QAOA_MAXITER, "rhobeg": 0.4}
+        )
         if best is None or res.fun < best["fun"]:
             best = {"fun": float(res.fun), "x": [float(v) for v in res.x]}
     if best is None:
@@ -227,9 +228,7 @@ def optimize_qaoa_depth(n, edges, p, seed, starts, maxiter, warm_start=None):
     sim = AerSimulator(method="statevector")
     rng = np.random.default_rng(seed)
     x0s = [
-        np.concatenate(
-            [rng.uniform(0, np.pi, p), rng.uniform(0, np.pi / 2, p)]
-        )
+        np.concatenate([rng.uniform(0, np.pi, p), rng.uniform(0, np.pi / 2, p)])
         for _ in range(starts)
     ]
     if warm_start is not None:
@@ -240,6 +239,7 @@ def optimize_qaoa_depth(n, edges, p, seed, starts, maxiter, warm_start=None):
     best = None
     t0 = time.perf_counter()
     for idx, x0 in enumerate(x0s):
+
         def neg(x, _sim=sim):
             nonlocal evals
             evals += 1
@@ -294,8 +294,12 @@ def warm_from(prev, p):
 def self_check():
     """Reproduce the recorded p=2/n=4 value with the historical settings."""
     q = optimize_qaoa_depth(
-        4, three_regular(4, SEED + 4 * 10 + 2), 2, SEED + 2000 + 4 * 10 + 2,
-        DEPTH_CONFIG[2]["starts"], DEPTH_CONFIG[2]["maxiter"],
+        4,
+        three_regular(4, SEED + 4 * 10 + 2),
+        2,
+        SEED + 2000 + 4 * 10 + 2,
+        DEPTH_CONFIG[2]["starts"],
+        DEPTH_CONFIG[2]["maxiter"],
     )
     got = q["expected_cut"]
     if abs(got - P2_K4_REFERENCE) > 1e-9:
