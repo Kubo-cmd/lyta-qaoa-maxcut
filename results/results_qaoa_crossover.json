@@ -1,0 +1,994 @@
+{
+  "study": "qaoa_crossover",
+  "date": "2026-12-10",
+  "seed": 7,
+  "instance_class": "seeded simple 3-regular MaxCut; n=4 is K4",
+  "not_an_operational_lyta_graph": true,
+  "sv_cap_qubits": 16,
+  "sv_cap_reason": "host was already swapping; no statevector above 16q",
+  "advantage_claim": false,
+  "sa_found_exact_on_every_quality_instance": true,
+  "quality": [
+    {
+      "n": 4,
+      "edges": [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "n_edges": 6,
+      "exact_cut": 4,
+      "sa": {
+        "best_cut": 4,
+        "schedule_that_set_best": {
+          "steps": 400,
+          "restarts": 8
+        },
+        "schedules_tried": [
+          {
+            "steps": 400,
+            "restarts": 8
+          },
+          {
+            "steps": 2000,
+            "restarts": 16
+          },
+          {
+            "steps": 8000,
+            "restarts": 8
+          }
+        ],
+        "seconds": 0.2638
+      },
+      "sa_found_exact": true,
+      "qaoa": [
+        {
+          "p": 1,
+          "gammas": [
+            1.8165559604456183
+          ],
+          "betas": [
+            1.8532281132137136
+          ],
+          "expected_cut": 3.6975160932438778,
+          "evals": 227,
+          "starts": 6,
+          "maxiter": 40,
+          "seconds": 0.2969,
+          "approx_ratio": 0.9243790233109694,
+          "beats_sa_expected_cut": false,
+          "mps_bond128_expected_cut": 3.6975160932441478,
+          "mps_bond128_seconds": 0.0006,
+          "mps_minus_sv": 2.7000623958883807e-13
+        },
+        {
+          "p": 2,
+          "gammas": [
+            2.7075648901253633,
+            2.757883078957091
+          ],
+          "betas": [
+            0.7253483009093874,
+            0.5110937426557852
+          ],
+          "expected_cut": 3.9995852216684833,
+          "evals": 160,
+          "starts": 4,
+          "maxiter": 40,
+          "seconds": 0.2495,
+          "approx_ratio": 0.9998963054171208,
+          "beats_sa_expected_cut": false,
+          "mps_bond128_expected_cut": 3.9995852216687906,
+          "mps_bond128_seconds": 0.0011,
+          "mps_minus_sv": 3.0730973321624333e-13
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "edges": [
+        [
+          0,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "n_edges": 12,
+      "exact_cut": 10,
+      "sa": {
+        "best_cut": 10,
+        "schedule_that_set_best": {
+          "steps": 400,
+          "restarts": 8
+        },
+        "schedules_tried": [
+          {
+            "steps": 400,
+            "restarts": 8
+          },
+          {
+            "steps": 2000,
+            "restarts": 16
+          },
+          {
+            "steps": 8000,
+            "restarts": 8
+          }
+        ],
+        "seconds": 0.259
+      },
+      "sa_found_exact": true,
+      "qaoa": [
+        {
+          "p": 1,
+          "gammas": [
+            2.8508619753473043
+          ],
+          "betas": [
+            0.35859347472834496
+          ],
+          "expected_cut": 8.006921196215703,
+          "evals": 207,
+          "starts": 6,
+          "maxiter": 40,
+          "seconds": 0.3244,
+          "approx_ratio": 0.8006921196215704,
+          "beats_sa_expected_cut": false,
+          "mps_bond128_expected_cut": 8.006921196212588,
+          "mps_bond128_seconds": 0.0013,
+          "mps_minus_sv": -3.1157298963080393e-12
+        },
+        {
+          "p": 2,
+          "gammas": [
+            1.3147858208191547,
+            1.1036966512915263
+          ],
+          "betas": [
+            1.0776445950698303,
+            0.27765610355916537
+          ],
+          "expected_cut": 8.784012335008986,
+          "evals": 160,
+          "starts": 4,
+          "maxiter": 40,
+          "seconds": 0.3448,
+          "approx_ratio": 0.8784012335008986,
+          "beats_sa_expected_cut": false,
+          "mps_bond128_expected_cut": 8.784012335004883,
+          "mps_bond128_seconds": 0.0032,
+          "mps_minus_sv": -4.1033842990145786e-12
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "edges": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "n_edges": 15,
+      "exact_cut": 13,
+      "sa": {
+        "best_cut": 13,
+        "schedule_that_set_best": {
+          "steps": 400,
+          "restarts": 8
+        },
+        "schedules_tried": [
+          {
+            "steps": 400,
+            "restarts": 8
+          },
+          {
+            "steps": 2000,
+            "restarts": 16
+          },
+          {
+            "steps": 8000,
+            "restarts": 8
+          }
+        ],
+        "seconds": 0.2619
+      },
+      "sa_found_exact": true,
+      "qaoa": [
+        {
+          "p": 1,
+          "gammas": [
+            1.2767129081639494
+          ],
+          "betas": [
+            1.2056949882543324
+          ],
+          "expected_cut": 10.07831772050258,
+          "evals": 202,
+          "starts": 6,
+          "maxiter": 40,
+          "seconds": 0.3715,
+          "approx_ratio": 0.7752552092694293,
+          "beats_sa_expected_cut": false,
+          "mps_bond128_expected_cut": 10.078317720511645,
+          "mps_bond128_seconds": 0.002,
+          "mps_minus_sv": 9.064748951459478e-12
+        },
+        {
+          "p": 2,
+          "gammas": [
+            1.280512686104158,
+            0.611827605734062
+          ],
+          "betas": [
+            1.3792267960697002,
+            0.2873486336238702
+          ],
+          "expected_cut": 10.865230835858014,
+          "evals": 160,
+          "starts": 4,
+          "maxiter": 40,
+          "seconds": 0.4236,
+          "approx_ratio": 0.8357869873736934,
+          "beats_sa_expected_cut": false,
+          "mps_bond128_expected_cut": 10.865230835788775,
+          "mps_bond128_seconds": 0.0119,
+          "mps_minus_sv": -6.923883688614296e-11
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "edges": [
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "n_edges": 18,
+      "exact_cut": 16,
+      "sa": {
+        "best_cut": 16,
+        "schedule_that_set_best": {
+          "steps": 400,
+          "restarts": 8
+        },
+        "schedules_tried": [
+          {
+            "steps": 400,
+            "restarts": 8
+          },
+          {
+            "steps": 2000,
+            "restarts": 16
+          },
+          {
+            "steps": 8000,
+            "restarts": 8
+          }
+        ],
+        "seconds": 0.2586
+      },
+      "sa_found_exact": true,
+      "qaoa": [
+        {
+          "p": 1,
+          "gammas": [
+            1.8728872895749964
+          ],
+          "betas": [
+            1.9516570300935259
+          ],
+          "expected_cut": 12.302719628380151,
+          "evals": 196,
+          "starts": 6,
+          "maxiter": 40,
+          "seconds": 0.5355,
+          "approx_ratio": 0.7689199767737595,
+          "beats_sa_expected_cut": false,
+          "mps_bond128_expected_cut": 12.302719628347239,
+          "mps_bond128_seconds": 0.0057,
+          "mps_minus_sv": -3.291233952040784e-11
+        },
+        {
+          "p": 2,
+          "gammas": [
+            2.9029966148165145,
+            1.132700535056875
+          ],
+          "betas": [
+            0.5303246143485312,
+            -0.2861049440932265
+          ],
+          "expected_cut": 13.472502487345974,
+          "evals": 160,
+          "starts": 4,
+          "maxiter": 40,
+          "seconds": 0.6183,
+          "approx_ratio": 0.8420314054591234,
+          "beats_sa_expected_cut": false,
+          "mps_bond128_expected_cut": 13.472502731858789,
+          "mps_bond128_seconds": 0.0771,
+          "mps_minus_sv": 2.445128153283349e-07
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "edges": [
+        [
+          1,
+          2
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          5,
+          12
+        ]
+      ],
+      "n_edges": 21,
+      "exact_cut": 18,
+      "sa": {
+        "best_cut": 18,
+        "schedule_that_set_best": {
+          "steps": 400,
+          "restarts": 8
+        },
+        "schedules_tried": [
+          {
+            "steps": 400,
+            "restarts": 8
+          },
+          {
+            "steps": 2000,
+            "restarts": 16
+          },
+          {
+            "steps": 8000,
+            "restarts": 8
+          }
+        ],
+        "seconds": 0.2767
+      },
+      "sa_found_exact": true,
+      "qaoa": [
+        {
+          "p": 1,
+          "gammas": [
+            1.2776553130482304
+          ],
+          "betas": [
+            1.2075771200206327
+          ],
+          "expected_cut": 14.08137117254178,
+          "evals": 219,
+          "starts": 6,
+          "maxiter": 40,
+          "seconds": 1.4458,
+          "approx_ratio": 0.7822983984745434,
+          "beats_sa_expected_cut": false,
+          "mps_bond128_expected_cut": 14.081371172537448,
+          "mps_bond128_seconds": 0.0069,
+          "mps_minus_sv": -4.332534331297211e-12
+        },
+        {
+          "p": 2,
+          "gammas": [
+            1.3230769004138563,
+            2.6712697163664045
+          ],
+          "betas": [
+            1.0950012966524203,
+            1.3106962004381766
+          ],
+          "expected_cut": 15.316302329458763,
+          "evals": 160,
+          "starts": 4,
+          "maxiter": 40,
+          "seconds": 1.357,
+          "approx_ratio": 0.8509056849699312,
+          "beats_sa_expected_cut": false,
+          "mps_bond128_expected_cut": 15.31629933827209,
+          "mps_bond128_seconds": 0.3662,
+          "mps_minus_sv": -2.991186672574031e-06
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "edges": [
+        [
+          0,
+          13
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          4,
+          14
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          12,
+          15
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "n_edges": 24,
+      "exact_cut": 21,
+      "sa": {
+        "best_cut": 21,
+        "schedule_that_set_best": {
+          "steps": 400,
+          "restarts": 8
+        },
+        "schedules_tried": [
+          {
+            "steps": 400,
+            "restarts": 8
+          },
+          {
+            "steps": 2000,
+            "restarts": 16
+          },
+          {
+            "steps": 8000,
+            "restarts": 8
+          }
+        ],
+        "seconds": 0.2629
+      },
+      "sa_found_exact": true,
+      "qaoa": [
+        {
+          "p": 1,
+          "gammas": [
+            2.8381292139028083
+          ],
+          "betas": [
+            1.9545738500667116
+          ],
+          "expected_cut": 16.45611101210091,
+          "evals": 222,
+          "starts": 6,
+          "maxiter": 40,
+          "seconds": 2.7017,
+          "approx_ratio": 0.7836243339095671,
+          "beats_sa_expected_cut": false,
+          "mps_bond128_expected_cut": 16.45611101212428,
+          "mps_bond128_seconds": 0.014,
+          "mps_minus_sv": 2.3369750579149695e-11
+        },
+        {
+          "p": 2,
+          "gammas": [
+            0.38688862463656687,
+            1.4067817570462455
+          ],
+          "betas": [
+            0.39251783471066265,
+            0.7942565687680981
+          ],
+          "expected_cut": 17.846071556406248,
+          "evals": 160,
+          "starts": 4,
+          "maxiter": 40,
+          "seconds": 3.4878,
+          "approx_ratio": 0.8498129312574404,
+          "beats_sa_expected_cut": false,
+          "mps_bond128_expected_cut": 17.84607172494138,
+          "mps_bond128_seconds": 0.7745,
+          "mps_minus_sv": 1.6853513074011062e-07
+        }
+      ]
+    }
+  ],
+  "timing": [
+    {
+      "n": 8,
+      "n_edges": 12,
+      "method": "statevector",
+      "bond_cap": null,
+      "angles": "fixed gamma=0.4 beta=0.3; timing only, not optimized",
+      "expected_cut": 3.8138450299689954,
+      "seconds": 0.001
+    },
+    {
+      "n": 8,
+      "n_edges": 12,
+      "method": "matrix_product_state",
+      "bond_cap": 32,
+      "angles": "fixed gamma=0.4 beta=0.3; timing only, not optimized",
+      "expected_cut": 3.8138450299664397,
+      "seconds": 0.0013
+    },
+    {
+      "n": 8,
+      "n_edges": 12,
+      "method": "matrix_product_state",
+      "bond_cap": 128,
+      "angles": "fixed gamma=0.4 beta=0.3; timing only, not optimized",
+      "expected_cut": 3.8138450299664397,
+      "seconds": 0.0015
+    },
+    {
+      "n": 12,
+      "n_edges": 18,
+      "method": "statevector",
+      "bond_cap": null,
+      "angles": "fixed gamma=0.4 beta=0.3; timing only, not optimized",
+      "expected_cut": 5.95967951396386,
+      "seconds": 0.0023
+    },
+    {
+      "n": 12,
+      "n_edges": 18,
+      "method": "matrix_product_state",
+      "bond_cap": 32,
+      "angles": "fixed gamma=0.4 beta=0.3; timing only, not optimized",
+      "expected_cut": 5.95967951397443,
+      "seconds": 0.0062
+    },
+    {
+      "n": 12,
+      "n_edges": 18,
+      "method": "matrix_product_state",
+      "bond_cap": 128,
+      "angles": "fixed gamma=0.4 beta=0.3; timing only, not optimized",
+      "expected_cut": 5.95967951397443,
+      "seconds": 0.0063
+    },
+    {
+      "n": 16,
+      "n_edges": 24,
+      "method": "statevector",
+      "bond_cap": null,
+      "angles": "fixed gamma=0.4 beta=0.3; timing only, not optimized",
+      "expected_cut": 7.986058013453546,
+      "seconds": 0.0151
+    },
+    {
+      "n": 16,
+      "n_edges": 24,
+      "method": "matrix_product_state",
+      "bond_cap": 32,
+      "angles": "fixed gamma=0.4 beta=0.3; timing only, not optimized",
+      "expected_cut": 7.986058013428241,
+      "seconds": 0.0182
+    },
+    {
+      "n": 16,
+      "n_edges": 24,
+      "method": "matrix_product_state",
+      "bond_cap": 128,
+      "angles": "fixed gamma=0.4 beta=0.3; timing only, not optimized",
+      "expected_cut": 7.986058013428241,
+      "seconds": 0.0153
+    },
+    {
+      "n": 20,
+      "n_edges": 30,
+      "method": "matrix_product_state",
+      "bond_cap": 32,
+      "angles": "fixed gamma=0.4 beta=0.3; timing only, not optimized",
+      "expected_cut": 9.950533940618422,
+      "seconds": 0.1638
+    },
+    {
+      "n": 20,
+      "n_edges": 30,
+      "method": "matrix_product_state",
+      "bond_cap": 64,
+      "angles": "fixed gamma=0.4 beta=0.3; timing only, not optimized",
+      "expected_cut": 9.892980528452348,
+      "seconds": 0.3097
+    },
+    {
+      "n": 20,
+      "n_edges": 30,
+      "method": "matrix_product_state",
+      "bond_cap": 128,
+      "angles": "fixed gamma=0.4 beta=0.3; timing only, not optimized",
+      "expected_cut": 9.892980528452348,
+      "seconds": 0.3078
+    },
+    {
+      "n": 24,
+      "n_edges": 36,
+      "method": "matrix_product_state",
+      "bond_cap": 32,
+      "angles": "fixed gamma=0.4 beta=0.3; timing only, not optimized",
+      "expected_cut": 12.099469678776575,
+      "seconds": 0.1872
+    },
+    {
+      "n": 24,
+      "n_edges": 36,
+      "method": "matrix_product_state",
+      "bond_cap": 64,
+      "angles": "fixed gamma=0.4 beta=0.3; timing only, not optimized",
+      "expected_cut": 11.986188898128706,
+      "seconds": 0.5717
+    },
+    {
+      "n": 24,
+      "n_edges": 36,
+      "method": "matrix_product_state",
+      "bond_cap": 128,
+      "angles": "fixed gamma=0.4 beta=0.3; timing only, not optimized",
+      "expected_cut": 11.919359027915728,
+      "seconds": 1.8195
+    },
+    {
+      "n": 32,
+      "n_edges": 48,
+      "method": "matrix_product_state",
+      "bond_cap": 32,
+      "angles": "fixed gamma=0.4 beta=0.3; timing only, not optimized",
+      "expected_cut": 16.912274157596844,
+      "seconds": 0.3782
+    },
+    {
+      "n": 32,
+      "n_edges": 48,
+      "method": "matrix_product_state",
+      "bond_cap": 64,
+      "angles": "fixed gamma=0.4 beta=0.3; timing only, not optimized",
+      "expected_cut": 16.66418435656539,
+      "seconds": 2.2618
+    },
+    {
+      "n": 32,
+      "n_edges": 48,
+      "method": "matrix_product_state",
+      "bond_cap": 128,
+      "angles": "fixed gamma=0.4 beta=0.3; timing only, not optimized",
+      "expected_cut": 16.45411629215698,
+      "seconds": 15.0022
+    }
+  ],
+  "seconds_total": 36.18
+}

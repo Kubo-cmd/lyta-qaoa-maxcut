@@ -1,0 +1,2107 @@
+{
+  "study": "qaoa_budget_p34",
+  "date": "2026-12-11",
+  "seed": 7,
+  "repeats": 3,
+  "n_list": [
+    12,
+    14
+  ],
+  "maxiter_shared": 800,
+  "starts": {
+    "1": 6,
+    "2": 4,
+    "3": 3,
+    "4": 3
+  },
+  "instance_class": "seeded simple 3-regular MaxCut; n=4 is K4",
+  "instance_seed_rule": "SEED + n + 100000*repeat",
+  "not_an_operational_lyta_graph": true,
+  "sv_cap_qubits": 16,
+  "budget_s": 600.0,
+  "budget_exhausted": false,
+  "prev": null,
+  "summary": {
+    "n=12/p=1": {
+      "count": 3,
+      "mean_ratio": 0.776363,
+      "min_ratio": 0.759477,
+      "max_ratio": 0.800692,
+      "mean_cut": 12.1549
+    },
+    "n=12/p=2": {
+      "count": 3,
+      "mean_ratio": 0.846606,
+      "min_ratio": 0.834183,
+      "max_ratio": 0.863572,
+      "mean_cut": 13.2578
+    },
+    "n=12/p=3": {
+      "count": 3,
+      "mean_ratio": 0.902721,
+      "min_ratio": 0.889337,
+      "max_ratio": 0.925362,
+      "mean_cut": 14.1351
+    },
+    "n=12/p=4": {
+      "count": 3,
+      "mean_ratio": 0.927329,
+      "min_ratio": 0.920939,
+      "max_ratio": 0.939077,
+      "mean_cut": 14.5242
+    },
+    "n=14/p=1": {
+      "count": 3,
+      "mean_ratio": 0.784978,
+      "min_ratio": 0.782298,
+      "max_ratio": 0.790337,
+      "mean_cut": 14.1296
+    },
+    "n=14/p=2": {
+      "count": 3,
+      "mean_ratio": 0.851372,
+      "min_ratio": 0.850352,
+      "max_ratio": 0.852261,
+      "mean_cut": 15.3247
+    },
+    "n=14/p=3": {
+      "count": 3,
+      "mean_ratio": 0.896261,
+      "min_ratio": 0.891433,
+      "max_ratio": 0.904128,
+      "mean_cut": 16.1327
+    },
+    "n=14/p=4": {
+      "count": 3,
+      "mean_ratio": 0.916678,
+      "min_ratio": 0.90981,
+      "max_ratio": 0.922661,
+      "mean_cut": 16.5002
+    }
+  },
+  "results_complete": true,
+  "results": [
+    {
+      "n": 12,
+      "repeat": 0,
+      "instance_seed": 19,
+      "edges": [
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "n_edges": 18,
+      "exact_cut": 16,
+      "sa": {
+        "best_cut": 16,
+        "schedule_that_set_best": {
+          "steps": 400,
+          "restarts": 8
+        },
+        "schedules_tried": [
+          {
+            "steps": 400,
+            "restarts": 8
+          },
+          {
+            "steps": 2000,
+            "restarts": 16
+          },
+          {
+            "steps": 8000,
+            "restarts": 8
+          }
+        ],
+        "seconds": 0.1819
+      },
+      "sa_found_exact": true,
+      "qaoa": [
+        {
+          "p": 1,
+          "gammas": [
+            1.8728872895749964
+          ],
+          "betas": [
+            1.9516570300935259
+          ],
+          "expected_cut": 12.302719628380151,
+          "evals": 196,
+          "starts": 6,
+          "random_starts": 6,
+          "maxiter": 800,
+          "hit_maxiter_any": false,
+          "per_start": [
+            {
+              "nfev": 34,
+              "fun": -12.30271962079203,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 35,
+              "fun": -12.302719520138027,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 33,
+              "fun": -12.302719601571056,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 35,
+              "fun": -12.302719621146563,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 33,
+              "fun": -12.302719628380151,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 26,
+              "fun": -8.999999979639396,
+              "hit_maxiter": false,
+              "is_warm": false
+            }
+          ],
+          "seconds": 0.3859,
+          "warm_start_used": false,
+          "starts_requested": 6,
+          "approx_ratio": 0.7689199767737595,
+          "beats_sa": false,
+          "mps_bond": 256,
+          "mps_expected_cut": 12.302719628347239,
+          "mps_seconds": 0.0051,
+          "mps_minus_sv": -3.291233952040784e-11
+        },
+        {
+          "p": 2,
+          "gammas": [
+            2.9024912161419376,
+            1.1313473746141978
+          ],
+          "betas": [
+            0.5355981505683478,
+            -0.28770426988905157
+          ],
+          "expected_cut": 13.473023298285293,
+          "evals": 557,
+          "starts": 4,
+          "random_starts": 4,
+          "maxiter": 800,
+          "hit_maxiter_any": false,
+          "per_start": [
+            {
+              "nfev": 90,
+              "fun": -13.114415343020712,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 121,
+              "fun": -13.47302313905262,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 77,
+              "fun": -13.473023298285293,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 269,
+              "fun": -13.338948367563365,
+              "hit_maxiter": false,
+              "is_warm": false
+            }
+          ],
+          "seconds": 1.5723,
+          "warm_start_used": false,
+          "starts_requested": 4,
+          "approx_ratio": 0.8420639561428308,
+          "beats_sa": false,
+          "mps_bond": 256,
+          "mps_expected_cut": 13.47302354327958,
+          "mps_seconds": 0.0604,
+          "mps_minus_sv": 2.4499428796787015e-07
+        },
+        {
+          "p": 3,
+          "gammas": [
+            2.924685955576744,
+            1.1667428072022632,
+            1.0900536117477408
+          ],
+          "betas": [
+            0.580388366115792,
+            -0.4484670274458058,
+            0.24202324728034966
+          ],
+          "expected_cut": 14.229389578767464,
+          "evals": 2673,
+          "starts": 4,
+          "random_starts": 3,
+          "maxiter": 800,
+          "hit_maxiter_any": true,
+          "per_start": [
+            {
+              "nfev": 800,
+              "fun": -13.690517801910328,
+              "hit_maxiter": true,
+              "is_warm": false
+            },
+            {
+              "nfev": 800,
+              "fun": -13.908980050921924,
+              "hit_maxiter": true,
+              "is_warm": false
+            },
+            {
+              "nfev": 592,
+              "fun": -14.020119213377058,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 481,
+              "fun": -14.229389578767464,
+              "hit_maxiter": false,
+              "is_warm": true
+            }
+          ],
+          "seconds": 9.9076,
+          "warm_start_used": true,
+          "starts_requested": 3,
+          "approx_ratio": 0.8893368486729665,
+          "beats_sa": false,
+          "mps_bond": 128,
+          "mps_expected_cut": 14.22939063344275,
+          "mps_seconds": 0.1183,
+          "mps_minus_sv": 1.0546752857720776e-06
+        },
+        {
+          "p": 4,
+          "gammas": [
+            2.944846869411405,
+            1.1920909046360861,
+            1.120108685502444,
+            1.0723447885244504
+          ],
+          "betas": [
+            0.5894412007888291,
+            -0.477494635585251,
+            0.3836638437278085,
+            -0.20219872507936842
+          ],
+          "expected_cut": 14.751545314712446,
+          "evals": 3182,
+          "starts": 4,
+          "random_starts": 3,
+          "maxiter": 800,
+          "hit_maxiter_any": true,
+          "per_start": [
+            {
+              "nfev": 800,
+              "fun": -14.046417375932508,
+              "hit_maxiter": true,
+              "is_warm": false
+            },
+            {
+              "nfev": 800,
+              "fun": -14.5122775984407,
+              "hit_maxiter": true,
+              "is_warm": false
+            },
+            {
+              "nfev": 800,
+              "fun": -14.087179883443426,
+              "hit_maxiter": true,
+              "is_warm": false
+            },
+            {
+              "nfev": 782,
+              "fun": -14.751545314712446,
+              "hit_maxiter": false,
+              "is_warm": true
+            }
+          ],
+          "seconds": 14.6526,
+          "warm_start_used": true,
+          "starts_requested": 3,
+          "approx_ratio": 0.9219715821695279,
+          "beats_sa": false,
+          "mps_bond": 256,
+          "mps_expected_cut": 14.751543778750884,
+          "mps_seconds": 0.1822,
+          "mps_minus_sv": -1.5359615623822265e-06
+        }
+      ],
+      "seconds": 26.884
+    },
+    {
+      "n": 12,
+      "repeat": 1,
+      "instance_seed": 100019,
+      "edges": [
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          2,
+          11
+        ]
+      ],
+      "n_edges": 18,
+      "exact_cut": 15,
+      "sa": {
+        "best_cut": 15,
+        "schedule_that_set_best": {
+          "steps": 400,
+          "restarts": 8
+        },
+        "schedules_tried": [
+          {
+            "steps": 400,
+            "restarts": 8
+          },
+          {
+            "steps": 2000,
+            "restarts": 16
+          },
+          {
+            "steps": 8000,
+            "restarts": 8
+          }
+        ],
+        "seconds": 0.1932
+      },
+      "sa_found_exact": true,
+      "qaoa": [
+        {
+          "p": 1,
+          "gammas": [
+            2.850879465727335
+          ],
+          "betas": [
+            1.9293540008853265
+          ],
+          "expected_cut": 12.010381764737465,
+          "evals": 211,
+          "starts": 6,
+          "random_starts": 6,
+          "maxiter": 800,
+          "hit_maxiter_any": false,
+          "per_start": [
+            {
+              "nfev": 29,
+              "fun": -12.01038175774135,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 26,
+              "fun": -8.99999995788588,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 36,
+              "fun": -12.010381692821547,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 44,
+              "fun": -12.010381764737465,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 42,
+              "fun": -12.010381733831352,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 34,
+              "fun": -12.010381733576276,
+              "hit_maxiter": false,
+              "is_warm": false
+            }
+          ],
+          "seconds": 0.4265,
+          "warm_start_used": false,
+          "starts_requested": 6,
+          "approx_ratio": 0.8006921176491644,
+          "beats_sa": false,
+          "mps_bond": 256,
+          "mps_expected_cut": 12.01038176473672,
+          "mps_seconds": 0.0095,
+          "mps_minus_sv": -7.442935157087049e-13
+        },
+        {
+          "p": 2,
+          "gammas": [
+            1.1370049057410014,
+            0.17599863198603435
+          ],
+          "betas": [
+            0.33775975766571253,
+            0.865765021454235
+          ],
+          "expected_cut": 12.953581779696101,
+          "evals": 914,
+          "starts": 4,
+          "random_starts": 4,
+          "maxiter": 800,
+          "hit_maxiter_any": false,
+          "per_start": [
+            {
+              "nfev": 409,
+              "fun": -12.953581779696101,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 136,
+              "fun": -12.865527158513457,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 168,
+              "fun": -12.86553215481212,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 201,
+              "fun": -12.8655306852129,
+              "hit_maxiter": false,
+              "is_warm": false
+            }
+          ],
+          "seconds": 2.6329,
+          "warm_start_used": false,
+          "starts_requested": 4,
+          "approx_ratio": 0.8635721186464067,
+          "beats_sa": false,
+          "mps_bond": 256,
+          "mps_expected_cut": 12.953581779646541,
+          "mps_seconds": 0.0626,
+          "mps_minus_sv": -4.956035581926699e-11
+        },
+        {
+          "p": 3,
+          "gammas": [
+            1.3572471546223268,
+            2.698935852861004,
+            -0.5226582185801748
+          ],
+          "betas": [
+            1.0359863728516459,
+            -0.3810861405892451,
+            1.3680419024462322
+          ],
+          "expected_cut": 13.880432451992686,
+          "evals": 1308,
+          "starts": 4,
+          "random_starts": 3,
+          "maxiter": 800,
+          "hit_maxiter_any": false,
+          "per_start": [
+            {
+              "nfev": 242,
+              "fun": -13.880432300530735,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 242,
+              "fun": -13.760792948086765,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 374,
+              "fun": -13.880432451992686,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 450,
+              "fun": -13.760792706055003,
+              "hit_maxiter": false,
+              "is_warm": true
+            }
+          ],
+          "seconds": 4.8659,
+          "warm_start_used": true,
+          "starts_requested": 3,
+          "approx_ratio": 0.925362163466179,
+          "beats_sa": false,
+          "mps_bond": 128,
+          "mps_expected_cut": 13.880431985377538,
+          "mps_seconds": 0.1228,
+          "mps_minus_sv": -4.6661514829793305e-07
+        },
+        {
+          "p": 4,
+          "gammas": [
+            3.3501898959531644,
+            0.6233950651848246,
+            1.4367909196798019,
+            2.148477572811987
+          ],
+          "betas": [
+            1.0008453049634096,
+            1.8152385789989618,
+            0.586603849867997,
+            1.393184708125751
+          ],
+          "expected_cut": 14.08616105254495,
+          "evals": 3200,
+          "starts": 4,
+          "random_starts": 3,
+          "maxiter": 800,
+          "hit_maxiter_any": true,
+          "per_start": [
+            {
+              "nfev": 800,
+              "fun": -13.724010700106025,
+              "hit_maxiter": true,
+              "is_warm": false
+            },
+            {
+              "nfev": 800,
+              "fun": -13.910496011467313,
+              "hit_maxiter": true,
+              "is_warm": false
+            },
+            {
+              "nfev": 800,
+              "fun": -14.08616105254495,
+              "hit_maxiter": true,
+              "is_warm": false
+            },
+            {
+              "nfev": 800,
+              "fun": -14.063059884273303,
+              "hit_maxiter": true,
+              "is_warm": true
+            }
+          ],
+          "seconds": 15.0521,
+          "warm_start_used": true,
+          "starts_requested": 3,
+          "approx_ratio": 0.9390774035029967,
+          "beats_sa": false,
+          "mps_bond": 256,
+          "mps_expected_cut": 14.086160799742379,
+          "mps_seconds": 0.1902,
+          "mps_minus_sv": -2.5280257176518717e-07
+        }
+      ],
+      "seconds": 23.363
+    },
+    {
+      "n": 12,
+      "repeat": 2,
+      "instance_seed": 200019,
+      "edges": [
+        [
+          0,
+          7
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "n_edges": 18,
+      "exact_cut": 16,
+      "sa": {
+        "best_cut": 16,
+        "schedule_that_set_best": {
+          "steps": 400,
+          "restarts": 8
+        },
+        "schedules_tried": [
+          {
+            "steps": 400,
+            "restarts": 8
+          },
+          {
+            "steps": 2000,
+            "restarts": 16
+          },
+          {
+            "steps": 8000,
+            "restarts": 8
+          }
+        ],
+        "seconds": 0.1945
+      },
+      "sa_found_exact": true,
+      "qaoa": [
+        {
+          "p": 1,
+          "gammas": [
+            1.274431487929699
+          ],
+          "betas": [
+            1.2013018994060722
+          ],
+          "expected_cut": 12.151634241195941,
+          "evals": 211,
+          "starts": 6,
+          "random_starts": 6,
+          "maxiter": 800,
+          "hit_maxiter_any": false,
+          "per_start": [
+            {
+              "nfev": 35,
+              "fun": -12.15163423006144,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 36,
+              "fun": -12.151634165149828,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 34,
+              "fun": -12.151634001151079,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 36,
+              "fun": -12.151634197643057,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 37,
+              "fun": -12.151633993542191,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 33,
+              "fun": -12.151634241195941,
+              "hit_maxiter": false,
+              "is_warm": false
+            }
+          ],
+          "seconds": 0.4288,
+          "warm_start_used": false,
+          "starts_requested": 6,
+          "approx_ratio": 0.7594771400747463,
+          "beats_sa": false,
+          "mps_bond": 256,
+          "mps_expected_cut": 12.151634241207788,
+          "mps_seconds": 0.0031,
+          "mps_minus_sv": 1.184652376196027e-11
+        },
+        {
+          "p": 2,
+          "gammas": [
+            1.3284248247402077,
+            2.692322260466974
+          ],
+          "betas": [
+            1.0310834745922637,
+            -0.29818835035852387
+          ],
+          "expected_cut": 13.346929120254817,
+          "evals": 798,
+          "starts": 4,
+          "random_starts": 4,
+          "maxiter": 800,
+          "hit_maxiter_any": false,
+          "per_start": [
+            {
+              "nfev": 207,
+              "fun": -12.9841334499485,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 235,
+              "fun": -13.206759234900858,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 86,
+              "fun": -13.346929120254817,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 270,
+              "fun": -13.206757038263374,
+              "hit_maxiter": false,
+              "is_warm": false
+            }
+          ],
+          "seconds": 2.5711,
+          "warm_start_used": false,
+          "starts_requested": 4,
+          "approx_ratio": 0.8341830700159261,
+          "beats_sa": false,
+          "mps_bond": 256,
+          "mps_expected_cut": 13.3469283955617,
+          "mps_seconds": 0.0421,
+          "mps_minus_sv": -7.246931161830616e-07
+        },
+        {
+          "p": 3,
+          "gammas": [
+            1.354728572964754,
+            2.7530851951561797,
+            1.123607702216197
+          ],
+          "betas": [
+            0.9634827423595262,
+            1.0648509350742836,
+            0.288439757249802
+          ],
+          "expected_cut": 14.295411142065053,
+          "evals": 2283,
+          "starts": 4,
+          "random_starts": 3,
+          "maxiter": 800,
+          "hit_maxiter_any": true,
+          "per_start": [
+            {
+              "nfev": 800,
+              "fun": -13.988888019367883,
+              "hit_maxiter": true,
+              "is_warm": false
+            },
+            {
+              "nfev": 134,
+              "fun": -14.295411142065053,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 800,
+              "fun": -13.593623080240812,
+              "hit_maxiter": true,
+              "is_warm": false
+            },
+            {
+              "nfev": 549,
+              "fun": -13.86018070577319,
+              "hit_maxiter": false,
+              "is_warm": true
+            }
+          ],
+          "seconds": 8.8768,
+          "warm_start_used": true,
+          "starts_requested": 3,
+          "approx_ratio": 0.8934631963790658,
+          "beats_sa": false,
+          "mps_bond": 128,
+          "mps_expected_cut": 14.295410736831661,
+          "mps_seconds": 0.0806,
+          "mps_minus_sv": -4.052333917314854e-07
+        },
+        {
+          "p": 4,
+          "gammas": [
+            1.3552016399549922,
+            2.7500272606555862,
+            1.0880849718054202,
+            0.9831315403742443
+          ],
+          "betas": [
+            0.9726496941078717,
+            1.088965290532568,
+            0.34249973544459716,
+            -0.1619546362124992
+          ],
+          "expected_cut": 14.735030594466442,
+          "evals": 3091,
+          "starts": 4,
+          "random_starts": 3,
+          "maxiter": 800,
+          "hit_maxiter_any": true,
+          "per_start": [
+            {
+              "nfev": 691,
+              "fun": -14.413684861408775,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 800,
+              "fun": -14.432383102156049,
+              "hit_maxiter": true,
+              "is_warm": false
+            },
+            {
+              "nfev": 800,
+              "fun": -14.384515673170098,
+              "hit_maxiter": true,
+              "is_warm": false
+            },
+            {
+              "nfev": 800,
+              "fun": -14.735030594466442,
+              "hit_maxiter": true,
+              "is_warm": true
+            }
+          ],
+          "seconds": 14.0912,
+          "warm_start_used": true,
+          "starts_requested": 3,
+          "approx_ratio": 0.9209394121541526,
+          "beats_sa": false,
+          "mps_bond": 256,
+          "mps_expected_cut": 14.735031015998851,
+          "mps_seconds": 0.1264,
+          "mps_minus_sv": 4.2153240897846445e-07
+        }
+      ],
+      "seconds": 26.22
+    },
+    {
+      "n": 14,
+      "repeat": 0,
+      "instance_seed": 21,
+      "edges": [
+        [
+          1,
+          2
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          5,
+          12
+        ]
+      ],
+      "n_edges": 21,
+      "exact_cut": 18,
+      "sa": {
+        "best_cut": 18,
+        "schedule_that_set_best": {
+          "steps": 400,
+          "restarts": 8
+        },
+        "schedules_tried": [
+          {
+            "steps": 400,
+            "restarts": 8
+          },
+          {
+            "steps": 2000,
+            "restarts": 16
+          },
+          {
+            "steps": 8000,
+            "restarts": 8
+          }
+        ],
+        "seconds": 0.1868
+      },
+      "sa_found_exact": true,
+      "qaoa": [
+        {
+          "p": 1,
+          "gammas": [
+            1.2776553130482304
+          ],
+          "betas": [
+            1.2075771200206327
+          ],
+          "expected_cut": 14.08137117254178,
+          "evals": 219,
+          "starts": 6,
+          "random_starts": 6,
+          "maxiter": 800,
+          "hit_maxiter_any": false,
+          "per_start": [
+            {
+              "nfev": 36,
+              "fun": -14.08137117254178,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 38,
+              "fun": -14.08137106191302,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 36,
+              "fun": -14.081371144664306,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 37,
+              "fun": -14.081371018000679,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 32,
+              "fun": -14.081370863095703,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 40,
+              "fun": -14.081371074392477,
+              "hit_maxiter": false,
+              "is_warm": false
+            }
+          ],
+          "seconds": 0.8866,
+          "warm_start_used": false,
+          "starts_requested": 6,
+          "approx_ratio": 0.7822983984745434,
+          "beats_sa": false,
+          "mps_bond": 256,
+          "mps_expected_cut": 14.081371172537448,
+          "mps_seconds": 0.0052,
+          "mps_minus_sv": -4.332534331297211e-12
+        },
+        {
+          "p": 2,
+          "gammas": [
+            4.458460380282835,
+            1.0974766449573001
+          ],
+          "betas": [
+            -0.49686478571894727,
+            0.2668297459194219
+          ],
+          "expected_cut": 15.327056586250311,
+          "evals": 456,
+          "starts": 4,
+          "random_starts": 4,
+          "maxiter": 800,
+          "hit_maxiter_any": false,
+          "per_start": [
+            {
+              "nfev": 81,
+              "fun": -15.327056450989165,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 81,
+              "fun": -15.327056515256642,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 100,
+              "fun": -15.327056586250311,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 194,
+              "fun": -15.12880825192197,
+              "hit_maxiter": false,
+              "is_warm": false
+            }
+          ],
+          "seconds": 2.7236,
+          "warm_start_used": false,
+          "starts_requested": 4,
+          "approx_ratio": 0.8515031436805729,
+          "beats_sa": false,
+          "mps_bond": 256,
+          "mps_expected_cut": 15.327054275720997,
+          "mps_seconds": 0.271,
+          "mps_minus_sv": -2.310529314542009e-06
+        },
+        {
+          "p": 3,
+          "gammas": [
+            4.496314223385856,
+            1.1339631809478046,
+            1.064282227222072
+          ],
+          "betas": [
+            -0.560158122976079,
+            0.4051445218703634,
+            -0.21657432179571331
+          ],
+          "expected_cut": 16.07801931307233,
+          "evals": 2594,
+          "starts": 4,
+          "random_starts": 3,
+          "maxiter": 800,
+          "hit_maxiter_any": true,
+          "per_start": [
+            {
+              "nfev": 577,
+              "fun": -15.703830433362107,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 800,
+              "fun": -15.64033572242821,
+              "hit_maxiter": true,
+              "is_warm": false
+            },
+            {
+              "nfev": 749,
+              "fun": -15.703836935201887,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 468,
+              "fun": -16.07801931307233,
+              "hit_maxiter": false,
+              "is_warm": true
+            }
+          ],
+          "seconds": 20.5413,
+          "warm_start_used": true,
+          "starts_requested": 3,
+          "approx_ratio": 0.8932232951706849,
+          "beats_sa": false,
+          "mps_bond": 128,
+          "mps_expected_cut": 16.078017948503543,
+          "mps_seconds": 0.6936,
+          "mps_minus_sv": -1.3645687850782906e-06
+        },
+        {
+          "p": 4,
+          "gammas": [
+            4.5119206409805255,
+            1.1809662230881726,
+            1.0809678593724565,
+            1.0145526080446603
+          ],
+          "betas": [
+            -0.5707908231334542,
+            0.42667702711855726,
+            -0.3056886221197528,
+            0.1658464238935084
+          ],
+          "expected_cut": 16.60789191640837,
+          "evals": 2936,
+          "starts": 4,
+          "random_starts": 3,
+          "maxiter": 800,
+          "hit_maxiter_any": true,
+          "per_start": [
+            {
+              "nfev": 800,
+              "fun": -16.42078008754841,
+              "hit_maxiter": true,
+              "is_warm": false
+            },
+            {
+              "nfev": 599,
+              "fun": -16.42201847622535,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 800,
+              "fun": -16.03641231239143,
+              "hit_maxiter": true,
+              "is_warm": false
+            },
+            {
+              "nfev": 737,
+              "fun": -16.60789191640837,
+              "hit_maxiter": false,
+              "is_warm": true
+            }
+          ],
+          "seconds": 28.9543,
+          "warm_start_used": true,
+          "starts_requested": 3,
+          "approx_ratio": 0.9226606620226873,
+          "beats_sa": false,
+          "mps_bond": 256,
+          "mps_expected_cut": 16.60789066692542,
+          "mps_seconds": 1.1467,
+          "mps_minus_sv": -1.2494829491060955e-06
+        }
+      ],
+      "seconds": 55.222
+    },
+    {
+      "n": 14,
+      "repeat": 1,
+      "instance_seed": 100021,
+      "edges": [
+        [
+          4,
+          12
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "n_edges": 21,
+      "exact_cut": 18,
+      "sa": {
+        "best_cut": 18,
+        "schedule_that_set_best": {
+          "steps": 400,
+          "restarts": 8
+        },
+        "schedules_tried": [
+          {
+            "steps": 400,
+            "restarts": 8
+          },
+          {
+            "steps": 2000,
+            "restarts": 16
+          },
+          {
+            "steps": 8000,
+            "restarts": 8
+          }
+        ],
+        "seconds": 0.1914
+      },
+      "sa_found_exact": true,
+      "qaoa": [
+        {
+          "p": 1,
+          "gammas": [
+            3.4395979895562947
+          ],
+          "betas": [
+            1.1981127980028785
+          ],
+          "expected_cut": 14.226072774012678,
+          "evals": 195,
+          "starts": 6,
+          "random_starts": 6,
+          "maxiter": 800,
+          "hit_maxiter_any": false,
+          "per_start": [
+            {
+              "nfev": 25,
+              "fun": -10.499999987701598,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 40,
+              "fun": -14.226072750206157,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 33,
+              "fun": -14.226072578010312,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 38,
+              "fun": -14.226072774012678,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 34,
+              "fun": -14.22607232840906,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 25,
+              "fun": -10.499999990890002,
+              "hit_maxiter": false,
+              "is_warm": false
+            }
+          ],
+          "seconds": 0.9012,
+          "warm_start_used": false,
+          "starts_requested": 6,
+          "approx_ratio": 0.7903373763340377,
+          "beats_sa": false,
+          "mps_bond": 256,
+          "mps_expected_cut": 14.226072774028925,
+          "mps_seconds": 0.0086,
+          "mps_minus_sv": 1.624655965315469e-11
+        },
+        {
+          "p": 2,
+          "gammas": [
+            2.7088522440879808,
+            0.18207871614968685
+          ],
+          "betas": [
+            1.235955107806385,
+            0.7092861404148753
+          ],
+          "expected_cut": 15.340693967881332,
+          "evals": 725,
+          "starts": 4,
+          "random_starts": 4,
+          "maxiter": 800,
+          "hit_maxiter_any": false,
+          "per_start": [
+            {
+              "nfev": 89,
+              "fun": -15.15616900461738,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 164,
+              "fun": -15.340693967881332,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 175,
+              "fun": -15.34069347432887,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 297,
+              "fun": -15.340683307772732,
+              "hit_maxiter": false,
+              "is_warm": false
+            }
+          ],
+          "seconds": 4.2212,
+          "warm_start_used": false,
+          "starts_requested": 4,
+          "approx_ratio": 0.8522607759934073,
+          "beats_sa": false,
+          "mps_bond": 256,
+          "mps_expected_cut": 15.340694201570845,
+          "mps_seconds": 0.3462,
+          "mps_minus_sv": 2.3368951218571965e-07
+        },
+        {
+          "p": 3,
+          "gammas": [
+            1.3545242176158498,
+            1.1332360070768002,
+            1.043733558160369
+          ],
+          "betas": [
+            1.0217408769804353,
+            1.9584216912291923,
+            1.370540584681845
+          ],
+          "expected_cut": 16.27430038075496,
+          "evals": 1999,
+          "starts": 4,
+          "random_starts": 3,
+          "maxiter": 800,
+          "hit_maxiter_any": false,
+          "per_start": [
+            {
+              "nfev": 660,
+              "fun": -16.129247408591887,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 434,
+              "fun": -16.27430038075496,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 269,
+              "fun": -15.688619948637331,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 636,
+              "fun": -16.12924396876972,
+              "hit_maxiter": false,
+              "is_warm": true
+            }
+          ],
+          "seconds": 16.3165,
+          "warm_start_used": true,
+          "starts_requested": 3,
+          "approx_ratio": 0.9041277989308311,
+          "beats_sa": false,
+          "mps_bond": 128,
+          "mps_expected_cut": 16.274301846297245,
+          "mps_seconds": 0.8832,
+          "mps_minus_sv": 1.4655422866383105e-06
+        },
+        {
+          "p": 4,
+          "gammas": [
+            1.347200519853208,
+            1.162970168784808,
+            0.6176400366179678,
+            0.598529684674174
+          ],
+          "betas": [
+            0.9455011332113348,
+            1.759963787017645,
+            1.3291128969962764,
+            -0.17159586705580976
+          ],
+          "expected_cut": 16.516141595521415,
+          "evals": 3200,
+          "starts": 4,
+          "random_starts": 3,
+          "maxiter": 800,
+          "hit_maxiter_any": true,
+          "per_start": [
+            {
+              "nfev": 800,
+              "fun": -16.230113072773822,
+              "hit_maxiter": true,
+              "is_warm": false
+            },
+            {
+              "nfev": 800,
+              "fun": -16.179696290428296,
+              "hit_maxiter": true,
+              "is_warm": false
+            },
+            {
+              "nfev": 800,
+              "fun": -16.21564186742605,
+              "hit_maxiter": true,
+              "is_warm": false
+            },
+            {
+              "nfev": 800,
+              "fun": -16.516141595521415,
+              "hit_maxiter": true,
+              "is_warm": true
+            }
+          ],
+          "seconds": 38.2379,
+          "warm_start_used": true,
+          "starts_requested": 3,
+          "approx_ratio": 0.9175634219734119,
+          "beats_sa": false,
+          "mps_bond": 256,
+          "mps_expected_cut": 16.51614236806758,
+          "mps_seconds": 1.826,
+          "mps_minus_sv": 7.725461657059896e-07
+        }
+      ],
+      "seconds": 62.741
+    },
+    {
+      "n": 14,
+      "repeat": 2,
+      "instance_seed": 200021,
+      "edges": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          3,
+          13
+        ]
+      ],
+      "n_edges": 21,
+      "exact_cut": 18,
+      "sa": {
+        "best_cut": 18,
+        "schedule_that_set_best": {
+          "steps": 400,
+          "restarts": 8
+        },
+        "schedules_tried": [
+          {
+            "steps": 400,
+            "restarts": 8
+          },
+          {
+            "steps": 2000,
+            "restarts": 16
+          },
+          {
+            "steps": 8000,
+            "restarts": 8
+          }
+        ],
+        "seconds": 0.1855
+      },
+      "sa_found_exact": true,
+      "qaoa": [
+        {
+          "p": 1,
+          "gammas": [
+            1.2776645536435074
+          ],
+          "betas": [
+            1.2076346618098457
+          ],
+          "expected_cut": 14.081371142164308,
+          "evals": 208,
+          "starts": 6,
+          "random_starts": 6,
+          "maxiter": 800,
+          "hit_maxiter_any": false,
+          "per_start": [
+            {
+              "nfev": 36,
+              "fun": -14.081371021502466,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 26,
+              "fun": -10.499999973225862,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 37,
+              "fun": -14.081371033671928,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 35,
+              "fun": -14.081371128209382,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 33,
+              "fun": -14.081371142164308,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 41,
+              "fun": -14.081371120934136,
+              "hit_maxiter": false,
+              "is_warm": false
+            }
+          ],
+          "seconds": 1.105,
+          "warm_start_used": false,
+          "starts_requested": 6,
+          "approx_ratio": 0.7822983967869059,
+          "beats_sa": false,
+          "mps_bond": 256,
+          "mps_expected_cut": 14.081371142191507,
+          "mps_seconds": 0.035,
+          "mps_minus_sv": 2.7199575924896635e-11
+        },
+        {
+          "p": 2,
+          "gammas": [
+            1.3166265179983776,
+            2.667506088634499
+          ],
+          "betas": [
+            1.0791376920968254,
+            -0.26206522025729406
+          ],
+          "expected_cut": 15.306334458923732,
+          "evals": 377,
+          "starts": 4,
+          "random_starts": 4,
+          "maxiter": 800,
+          "hit_maxiter_any": false,
+          "per_start": [
+            {
+              "nfev": 70,
+              "fun": -15.306333916821085,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 84,
+              "fun": -15.306334437619865,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 116,
+              "fun": -15.033136986193135,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 107,
+              "fun": -15.306334458923732,
+              "hit_maxiter": false,
+              "is_warm": false
+            }
+          ],
+          "seconds": 2.787,
+          "warm_start_used": false,
+          "starts_requested": 4,
+          "approx_ratio": 0.8503519143846519,
+          "beats_sa": false,
+          "mps_bond": 256,
+          "mps_expected_cut": 15.306332237668437,
+          "mps_seconds": 0.3128,
+          "mps_minus_sv": -2.2212552952538545e-06
+        },
+        {
+          "p": 3,
+          "gammas": [
+            1.354511831432552,
+            2.6939671461799284,
+            1.045248996386409
+          ],
+          "betas": [
+            1.0196332996077648,
+            -0.3863690039226404,
+            0.2081169219546747
+          ],
+          "expected_cut": 16.045797613423925,
+          "evals": 2616,
+          "starts": 4,
+          "random_starts": 3,
+          "maxiter": 800,
+          "hit_maxiter_any": true,
+          "per_start": [
+            {
+              "nfev": 800,
+              "fun": -15.71424254956369,
+              "hit_maxiter": true,
+              "is_warm": false
+            },
+            {
+              "nfev": 800,
+              "fun": -15.475784522861112,
+              "hit_maxiter": true,
+              "is_warm": false
+            },
+            {
+              "nfev": 521,
+              "fun": -15.661501685586876,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 495,
+              "fun": -16.045797613423925,
+              "hit_maxiter": false,
+              "is_warm": true
+            }
+          ],
+          "seconds": 24.9701,
+          "warm_start_used": true,
+          "starts_requested": 3,
+          "approx_ratio": 0.8914332007457736,
+          "beats_sa": false,
+          "mps_bond": 128,
+          "mps_expected_cut": 16.045797948844825,
+          "mps_seconds": 0.9042,
+          "mps_minus_sv": 3.354208999439834e-07
+        },
+        {
+          "p": 4,
+          "gammas": [
+            1.1714153273866228,
+            2.2227208295043805,
+            2.0501335998946764,
+            0.5649241724478289
+          ],
+          "betas": [
+            1.4596598744377456,
+            1.1127177171074356,
+            0.3248838358020001,
+            0.18506672825870255
+          ],
+          "expected_cut": 16.37657991739106,
+          "evals": 2884,
+          "starts": 4,
+          "random_starts": 3,
+          "maxiter": 800,
+          "hit_maxiter_any": true,
+          "per_start": [
+            {
+              "nfev": 752,
+              "fun": -16.37657991739106,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 532,
+              "fun": -16.050445797209864,
+              "hit_maxiter": false,
+              "is_warm": false
+            },
+            {
+              "nfev": 800,
+              "fun": -16.32662630099394,
+              "hit_maxiter": true,
+              "is_warm": false
+            },
+            {
+              "nfev": 800,
+              "fun": -16.27736646741033,
+              "hit_maxiter": true,
+              "is_warm": true
+            }
+          ],
+          "seconds": 37.7087,
+          "warm_start_used": true,
+          "starts_requested": 3,
+          "approx_ratio": 0.9098099954106144,
+          "beats_sa": false,
+          "mps_bond": 256,
+          "mps_expected_cut": 16.376581547559187,
+          "mps_seconds": 1.4007,
+          "mps_minus_sv": 1.6301681284858205e-06
+        }
+      ],
+      "seconds": 69.224
+    }
+  ]
+}
