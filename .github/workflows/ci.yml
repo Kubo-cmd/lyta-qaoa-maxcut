@@ -37,6 +37,9 @@ jobs:
       - name: Test
         run: python -m pytest -q
 
+      - name: Coverage gate (90%)
+        run: python -m coverage report --show-missing
+
       - name: Playground smoke
         run: python playground.py --n 4 --maxiter 20
 

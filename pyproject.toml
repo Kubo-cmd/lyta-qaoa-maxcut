@@ -25,7 +25,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-test = ["pytest>=8"]
+test = ["pytest>=8", "pytest-cov>=4"]
 
 [project.scripts]
 lyta-qaoa-maxcut = "lyta_qaoa_maxcut.cli:main"
@@ -33,7 +33,14 @@ lyta-qaoa-maxcut = "lyta_qaoa_maxcut.cli:main"
 [tool.setuptools.packages.find]
 where = ["src"]
 
+[tool.coverage.run]
+source = ["lyta_qaoa_maxcut"]
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 90
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["src"]
-addopts = "-q"
+addopts = "-q --cov=lyta_qaoa_maxcut --cov-report=term-missing --cov-fail-under=90"

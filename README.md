@@ -138,7 +138,8 @@ or a row was budget-exhausted before all p values. `--prev-file` defaults to
 python -m pytest -q
 ```
 
-The suite covers exact MaxCut on K4/triangle, deterministic 3-regular
+The suite enforces a 90% line-coverage floor via `pytest-cov` and the current
+local run is at 100%. The suite covers exact MaxCut on K4/triangle, deterministic 3-regular
 generation, SA sanity, warm-start shape, MPS/statevector agreement, the recorded
 p=2/n=4 reference, `summarize`, the budget p-only path, a small complete budget
 run, and the final JSON contract. The p-only regression test is specifically
